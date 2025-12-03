@@ -1,0 +1,116 @@
+
+    <%- include('../layout/headSection')-%>
+    <%- include('../layout/header')-%>
+<!-- ABOUT PAGE -->
+<section class="py-5 bg-light">
+  <div class="container">
+    <div class="row align-items-center">
+
+      <!-- Left Image -->
+      <div class="col-md-6">
+        <div class="image-wrapper" style="overflow:hidden; border-radius:10px;">
+          <img 
+            src="https://images.unsplash.com/photo-1557804506-669a67965ba0?w=1000
+" 
+            class="img-fluid about-img"
+            alt="About Us"
+            style="transition:transform 0.5s ease;"
+          />
+        </div>
+      </div>
+
+      <!-- Right Content -->
+      <div class="col-md-6 mt-4 mt-md-0">
+        <h2 class="fw-bold">About Us</h2>
+        <p class="mt-3 text-muted">
+          We are a modern digital company focused on delivering powerful,
+          user-friendly solutions. Our goal is to help businesses grow through
+          innovation and great design.
+        </p>
+
+        <p class="text-muted">
+          With years of experience in development, UI/UX, and cloud services,
+          we build fast, reliable products that people love to use.
+        </p>
+
+        <a href="#" class="btn btn-warning mt-3">Learn More</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- OUR MISSION -->
+<section class="py-5">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-4">Our Mission</h2>
+    <p class="text-muted mb-5 mx-auto" style="max-width: 700px;">
+      Our mission is to provide high-quality digital services that empower
+      users to achieve their goals efficiently.
+    </p>
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="card h-100 mission-card text-center p-4">
+          <i class="bi bi-lightbulb-fill fs-1 mb-3 mission-icon text-warning"></i>
+          <h5 class="fw-bold">Innovative Ideas</h5>
+          <p class="text-muted mt-2">
+            Unique solutions tailored to your business needs.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 mission-card text-center p-4">
+          <i class="bi bi-people-fill fs-1 mb-3 mission-icon text-warning"></i>
+          <h5 class="fw-bold">Expert Team</h5>
+          <p class="text-muted mt-2">
+            Skilled professionals dedicated to results.
+          </p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="card h-100 mission-card text-center p-4">
+          <i class="bi bi-check2-circle fs-1 mb-3 mission-icon text-warning"></i>
+          <h5 class="fw-bold">Quality Delivery</h5>
+          <p class="text-muted mt-2">
+            Reliable and efficient solutions every time.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- HOVER EFFECT CSS -->
+<style>
+  /* Image Hover Zoom */
+  .about-img:hover {
+    transform: scale(1.06);
+  }
+
+  /* Mission Card Hover */
+  .mission-card {
+    transition: all 0.3s ease;
+    border-radius: 12px;
+    cursor: pointer;
+  }
+
+  .mission-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+  }
+
+  /* Icon Hover Color Animation */
+  .mission-card:hover .mission-icon {
+    color: #ffbb00 !important;
+    transform: scale(1.1);
+    transition: transform 0.3s ease, color 0.3s ease;
+  }
+</style>
+    <%- include('../layout/footer')-%>
+    

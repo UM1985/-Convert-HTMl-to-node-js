@@ -1,0 +1,55 @@
+
+    <%- include('../layout/headSection')-%>
+    <%- include('../layout/header')-%>
+    <!-- Services SECTION ONLY -->
+
+<section class="py-5 bg-light">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-4">Our <span class="text-warning">Services</span></h2>
+    <p class="text-muted mb-5">We provide top-notch solutions to help boost your business performance.</p>
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="p-4 bg-white shadow rounded service-card">
+          <i class="bi bi-lightning-charge-fill text-warning fs-1 mb-3"></i>
+          <h5 class="fw-bold">Fast Performance</h5>
+          <p class="text-muted">Lightning-fast and optimized systems built for scalability and efficiency.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="p-4 bg-white shadow rounded service-card">
+          <i class="bi bi-shield-lock-fill text-warning fs-1 mb-3"></i>
+          <h5 class="fw-bold">Secure Platform</h5>
+          <p class="text-muted">Industry-level security built into every interaction and database layer.</p>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="p-4 bg-white shadow rounded service-card">
+          <i class="bi bi-laptop-fill text-warning fs-1 mb-3"></i>
+          <h5 class="fw-bold">Custom Development</h5>
+          <p class="text-muted">Tailored software solutions built to match your business goals.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+  .service-card {
+    transition: transform .3s ease, box-shadow .3s ease;
+    cursor: pointer;
+  }
+  .service-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 25px rgba(0,0,0,.2);
+  }
+</style>
+
+
+
+    <%- include('../layout/footer')-%>
+    

@@ -1,0 +1,73 @@
+
+    <%- include('../layout/headSection')-%>
+    <%- include('../layout/header')-%>
+    <!-- Pricing SECTION ONLY -->
+
+
+
+<section class="py-5">
+  <div class="container text-center">
+    <h2 class="fw-bold mb-4">Our <span class="text-warning">Pricing</span></h2>
+    <p class="text-muted mb-5">Choose the plan that fits your business needs.</p>
+
+    <div class="row g-4">
+
+      <div class="col-md-4">
+        <div class="pricing-card bg-white shadow rounded p-4">
+          <h5 class="fw-bold">Basic</h5>
+          <h2 class="text-warning fw-bold mt-3">$19<span class="fs-6 text-muted">/mo</span></h2>
+          <ul class="list-unstyled mt-3">
+            <li>✔ Access to core features</li>
+            <li>✔ Email support</li>
+            <li>✔ 1 user only</li>
+          </ul>
+          <button class="btn btn-outline-warning mt-3">Get Started</button>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="pricing-card bg-dark text-light shadow rounded p-4 scale-card">
+          <h5 class="fw-bold">Pro</h5>
+          <h2 class="text-warning fw-bold mt-3">$49<span class="fs-6 text-light">/mo</span></h2>
+          <ul class="list-unstyled mt-3">
+            <li>✔ All Basic features</li>
+            <li>✔ Priority support</li>
+            <li>✔ Up to 5 users</li>
+          </ul>
+          <button class="btn btn-warning mt-3">Choose Plan</button>
+        </div>
+      </div>
+
+      <div class="col-md-4">
+        <div class="pricing-card bg-white shadow rounded p-4">
+          <h5 class="fw-bold">Enterprise</h5>
+          <h2 class="text-warning fw-bold mt-3">$99<span class="fs-6 text-muted">/mo</span></h2>
+          <ul class="list-unstyled mt-3">
+            <li>✔ Dedicated support</li>
+            <li>✔ Unlimited users</li>
+            <li>✔ Full access to all tools</li>
+          </ul>
+          <button class="btn btn-outline-warning mt-3">Contact Us</button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+  .pricing-card {
+    transition: transform .3s ease, box-shadow .3s ease;
+  }
+  .pricing-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 8px 30px rgba(0,0,0,.25);
+  }
+  .scale-card {
+    transform: scale(1.05);
+  }
+</style>
+
+
+    <%- include('../layout/footer')-%>
+    
